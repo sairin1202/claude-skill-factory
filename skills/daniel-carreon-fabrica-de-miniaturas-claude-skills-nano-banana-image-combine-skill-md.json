@@ -1,0 +1,23 @@
+{
+  "author": "daniel-carreon",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/122741302?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Combine multiple images using Gemini 3 Pro (Nano Banana Pro) via OpenRouter. Use when merging 2-8 images with AI-guided composition.",
+  "forks": 13,
+  "git_clone_https": "https://github.com/daniel-carreon/fabrica-de-miniaturas.git",
+  "git_clone_ssh": "git@github.com:daniel-carreon/fabrica-de-miniaturas.git",
+  "githubUrl": "https://github.com/daniel-carreon/fabrica-de-miniaturas/tree/fabrica-de-miniaturas/.claude/skills/nano-banana-image-combine",
+  "hasMarketplace": false,
+  "id": "daniel-carreon-fabrica-de-miniaturas-claude-skills-nano-banana-image-combine-skill-md",
+  "name": "nano-banana-image-combine",
+  "path": "SKILL.md",
+  "repository": "daniel-carreon/fabrica-de-miniaturas",
+  "skills_zip_url": "https://github.com/daniel-carreon/fabrica-de-miniaturas/archive/refs/heads/main.zip",
+  "stars": 6,
+  "tarball_api_url": "https://api.github.com/repos/daniel-carreon/fabrica-de-miniaturas/tarball",
+  "tarball_url": "https://github.com/daniel-carreon/fabrica-de-miniaturas/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763771508,
+  "updatedAtIso": "2025-11-22T00:31:48+00:00",
+  "zipball_api_url": "https://api.github.com/repos/daniel-carreon/fabrica-de-miniaturas/zipball"
+}

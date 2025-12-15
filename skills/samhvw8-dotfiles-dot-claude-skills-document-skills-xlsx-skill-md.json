@@ -1,0 +1,23 @@
+{
+  "author": "samhvw8",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/12538214?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "\"Excel spreadsheet processing and analysis. Formats: .xlsx, .xlsm, .csv, .tsv. Capabilities: create spreadsheets, formulas (error-free), formatting, data analysis, charts, pivot tables, conditional formatting, data validation, template preservation. Actions: create, edit, analyze, visualize, recalculate spreadsheets. Keywords: Excel, spreadsheet, xlsx, csv, formula, VLOOKUP, SUMIF, pivot table, chart, graph, data analysis, formatting, conditional formatting, data validation, workbook, worksheet, cell reference, named range, macro. Use when: creating spreadsheets, editing Excel files, analyzing tabular data, building formulas, creating charts/graphs, working with CSV/TSV, preserving spreadsheet templates.\"",
+  "forks": 2,
+  "git_clone_https": "https://github.com/samhvw8/dotfiles.git",
+  "git_clone_ssh": "git@github.com:samhvw8/dotfiles.git",
+  "githubUrl": "https://github.com/samhvw8/dotfiles/tree/master/dot_claude/skills/document-skills/xlsx",
+  "hasMarketplace": false,
+  "id": "samhvw8-dotfiles-dot-claude-skills-document-skills-xlsx-skill-md",
+  "name": "xlsx",
+  "path": "SKILL.md",
+  "repository": "samhvw8/dotfiles",
+  "skills_zip_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.zip",
+  "stars": 5,
+  "tarball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/tarball",
+  "tarball_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765249754,
+  "updatedAtIso": "2025-12-09T03:09:14+00:00",
+  "zipball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/zipball"
+}

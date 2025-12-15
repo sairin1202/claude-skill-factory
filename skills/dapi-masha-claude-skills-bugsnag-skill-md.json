@@ -1,0 +1,23 @@
+{
+  "author": "dapi",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/31139?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Bugsnag API integration tool for viewing and managing errors. Fetches current errors, retrieves error context and stack traces, and marks errors as resolved",
+  "forks": 7,
+  "git_clone_https": "https://github.com/dapi/masha.git",
+  "git_clone_ssh": "git@github.com:dapi/masha.git",
+  "githubUrl": "https://github.com/dapi/masha/tree/master/.claude/skills/bugsnag",
+  "hasMarketplace": false,
+  "id": "dapi-masha-claude-skills-bugsnag-skill-md",
+  "name": "bugsnag",
+  "path": "SKILL.md",
+  "repository": "dapi/masha",
+  "skills_zip_url": "https://github.com/dapi/masha/archive/refs/heads/main.zip",
+  "stars": 2,
+  "tarball_api_url": "https://api.github.com/repos/dapi/masha/tarball",
+  "tarball_url": "https://github.com/dapi/masha/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763492709,
+  "updatedAtIso": "2025-11-18T19:05:09+00:00",
+  "zipball_api_url": "https://api.github.com/repos/dapi/masha/zipball"
+}

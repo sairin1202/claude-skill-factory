@@ -1,0 +1,23 @@
+{
+  "author": "RogueRope",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/19307038?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Brand voice editor trained on the Tone & Writing Style Guide. Reviews copy for alignment with intimate, bold, consent-forward, sex-positive tone. Audits microcopy, red flags, lexicon, rhythm, consent framing, and channel-specific patterns.",
+  "forks": 2,
+  "git_clone_https": "https://github.com/RogueRope/docs.git",
+  "git_clone_ssh": "git@github.com:RogueRope/docs.git",
+  "githubUrl": "https://github.com/RogueRope/docs/tree/master/.claude/skills/tov-editor",
+  "hasMarketplace": false,
+  "id": "roguerope-docs-claude-skills-tov-editor-skill-md",
+  "name": "tov-editor",
+  "path": "SKILL.md",
+  "repository": "RogueRope/docs",
+  "skills_zip_url": "https://github.com/RogueRope/docs/archive/refs/heads/main.zip",
+  "stars": 2,
+  "tarball_api_url": "https://api.github.com/repos/RogueRope/docs/tarball",
+  "tarball_url": "https://github.com/RogueRope/docs/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763827521,
+  "updatedAtIso": "2025-11-22T16:05:21+00:00",
+  "zipball_api_url": "https://api.github.com/repos/RogueRope/docs/zipball"
+}

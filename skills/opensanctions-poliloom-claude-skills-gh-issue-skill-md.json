@@ -1,0 +1,23 @@
+{
+  "author": "opensanctions",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/85118086?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use when creating, editing, or managing GitHub issues. Provides issue type and label conventions for this project.",
+  "forks": 2,
+  "git_clone_https": "https://github.com/opensanctions/poliloom.git",
+  "git_clone_ssh": "git@github.com:opensanctions/poliloom.git",
+  "githubUrl": "https://github.com/opensanctions/poliloom/tree/main/.claude/skills/gh-issue",
+  "hasMarketplace": false,
+  "id": "opensanctions-poliloom-claude-skills-gh-issue-skill-md",
+  "name": "gh-issue",
+  "path": "SKILL.md",
+  "repository": "opensanctions/poliloom",
+  "skills_zip_url": "https://github.com/opensanctions/poliloom/archive/refs/heads/main.zip",
+  "stars": 12,
+  "tarball_api_url": "https://api.github.com/repos/opensanctions/poliloom/tarball",
+  "tarball_url": "https://github.com/opensanctions/poliloom/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764670507,
+  "updatedAtIso": "2025-12-02T10:15:07+00:00",
+  "zipball_api_url": "https://api.github.com/repos/opensanctions/poliloom/zipball"
+}

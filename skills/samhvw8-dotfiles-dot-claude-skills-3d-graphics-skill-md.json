@@ -1,0 +1,23 @@
+{
+  "author": "samhvw8",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/12538214?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "\"3D web graphics with Three.js (WebGL/WebGPU). Capabilities: scenes, cameras, geometries, materials, lights, animations, model loading (GLTF/FBX), PBR materials, shadows, post-processing (bloom, SSAO, SSR), custom shaders, instancing, LOD, physics, VR/XR. Actions: create, build, animate, render 3D scenes/models. Keywords: Three.js, WebGL, WebGPU, 3D graphics, scene, camera, geometry, material, light, animation, GLTF, FBX, OrbitControls, PBR, shadow mapping, post-processing, bloom, SSAO, shader, instancing, LOD, WebXR, VR, AR, product configurator, data visualization, architectural walkthrough, interactive 3D, canvas. Use when: creating 3D visualizations, building WebGL/WebGPU apps, loading 3D models, adding animations, implementing VR/XR, creating interactive graphics, building product configurators.\"",
+  "forks": 2,
+  "git_clone_https": "https://github.com/samhvw8/dotfiles.git",
+  "git_clone_ssh": "git@github.com:samhvw8/dotfiles.git",
+  "githubUrl": "https://github.com/samhvw8/dotfiles/tree/master/dot_claude/skills/3d-graphics",
+  "hasMarketplace": false,
+  "id": "samhvw8-dotfiles-dot-claude-skills-3d-graphics-skill-md",
+  "name": "3d-graphics",
+  "path": "SKILL.md",
+  "repository": "samhvw8/dotfiles",
+  "skills_zip_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.zip",
+  "stars": 5,
+  "tarball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/tarball",
+  "tarball_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765249754,
+  "updatedAtIso": "2025-12-09T03:09:14+00:00",
+  "zipball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/zipball"
+}

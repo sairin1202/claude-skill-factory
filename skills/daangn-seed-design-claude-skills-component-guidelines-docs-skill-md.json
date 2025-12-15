@@ -1,0 +1,23 @@
+{
+  "author": "daangn",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/12152522?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Generate comprehensive component guideline documentation for SEED Design System. Use when creating or updating design guideline documentation in ./docs/content/docs/components directory. This skill helps create high-quality documentation similar to action-button.mdx.",
+  "forks": 35,
+  "git_clone_https": "https://github.com/daangn/seed-design.git",
+  "git_clone_ssh": "git@github.com:daangn/seed-design.git",
+  "githubUrl": "https://github.com/daangn/seed-design/tree/dev/.claude/skills/component-guidelines-docs",
+  "hasMarketplace": false,
+  "id": "daangn-seed-design-claude-skills-component-guidelines-docs-skill-md",
+  "name": "component-guidelines-docs",
+  "path": "SKILL.md",
+  "repository": "daangn/seed-design",
+  "skills_zip_url": "https://github.com/daangn/seed-design/archive/refs/heads/main.zip",
+  "stars": 789,
+  "tarball_api_url": "https://api.github.com/repos/daangn/seed-design/tarball",
+  "tarball_url": "https://github.com/daangn/seed-design/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764075808,
+  "updatedAtIso": "2025-11-25T13:03:28+00:00",
+  "zipball_api_url": "https://api.github.com/repos/daangn/seed-design/zipball"
+}

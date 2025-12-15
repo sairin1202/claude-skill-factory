@@ -1,0 +1,23 @@
+{
+  "author": "samhvw8",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/12538214?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "\"Full-stack web development with Next.js and Turborepo. Stack: Next.js 14+ (App Router, RSC, Server Actions, PPR, SSR, SSG, ISR), Turborepo (monorepo, pipelines, remote caching), RemixIcon (3100+ icons). Capabilities: server components, API routes, middleware, caching strategies, build optimization, monorepo management. Actions: create, build, deploy, optimize Next.js apps, setup monorepo, configure caching. Keywords: Next.js, App Router, Server Components, RSC, Server Actions, SSR, SSG, ISR, PPR, Turborepo, monorepo, remote cache, build pipeline, parallel execution, workspace, pnpm, icons. Use when: building Next.js apps, implementing SSR/SSG, setting up monorepos, optimizing build performance, configuring caching strategies, managing shared dependencies.\"",
+  "forks": 2,
+  "git_clone_https": "https://github.com/samhvw8/dotfiles.git",
+  "git_clone_ssh": "git@github.com:samhvw8/dotfiles.git",
+  "githubUrl": "https://github.com/samhvw8/dotfiles/tree/master/dot_claude/skills/nextjs-turborepo",
+  "hasMarketplace": false,
+  "id": "samhvw8-dotfiles-dot-claude-skills-nextjs-turborepo-skill-md",
+  "name": "nextjs-turborepo",
+  "path": "SKILL.md",
+  "repository": "samhvw8/dotfiles",
+  "skills_zip_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.zip",
+  "stars": 5,
+  "tarball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/tarball",
+  "tarball_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765249754,
+  "updatedAtIso": "2025-12-09T03:09:14+00:00",
+  "zipball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/zipball"
+}

@@ -1,0 +1,23 @@
+{
+  "author": "mikopbx",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/58547382?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Управление переводами REST API ключей (rest_*) для MikoPBX. Автоматически находит отсутствующие русские ключи в RestApi.php и синхронизирует их с исходным кодом. Использовать при проверке переводов API, после добавления новых endpoints или перед релизом.",
+  "forks": 71,
+  "git_clone_https": "https://github.com/mikopbx/Core.git",
+  "git_clone_ssh": "git@github.com:mikopbx/Core.git",
+  "githubUrl": "https://github.com/mikopbx/Core/tree/develop/.claude/skills/restapi-translations",
+  "hasMarketplace": false,
+  "id": "mikopbx-core-claude-skills-restapi-translations-skill-md",
+  "name": "restapi-translations",
+  "path": "SKILL.md",
+  "repository": "mikopbx/Core",
+  "skills_zip_url": "https://github.com/mikopbx/Core/archive/refs/heads/main.zip",
+  "stars": 489,
+  "tarball_api_url": "https://api.github.com/repos/mikopbx/Core/tarball",
+  "tarball_url": "https://github.com/mikopbx/Core/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764085725,
+  "updatedAtIso": "2025-11-25T15:48:45+00:00",
+  "zipball_api_url": "https://api.github.com/repos/mikopbx/Core/zipball"
+}

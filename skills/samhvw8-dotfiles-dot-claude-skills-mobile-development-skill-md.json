@@ -1,0 +1,23 @@
+{
+  "author": "samhvw8",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/12538214?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "\"Cross-platform and native mobile development. Frameworks: React Native, Flutter, Swift/SwiftUI, Kotlin/Jetpack Compose. Capabilities: mobile UI, offline-first architecture, push notifications, deep linking, biometrics, app store deployment. Actions: build, create, implement, optimize, test, deploy mobile apps. Keywords: iOS, Android, React Native, Flutter, Swift, Kotlin, mobile app, offline sync, push notification, deep link, biometric auth, App Store, Play Store, iOS HIG, Material Design, battery optimization, memory management, mobile performance. Use when: building mobile apps, implementing mobile-first UX, choosing native vs cross-platform, optimizing battery/memory/network, deploying to app stores, handling mobile-specific features.\"",
+  "forks": 2,
+  "git_clone_https": "https://github.com/samhvw8/dotfiles.git",
+  "git_clone_ssh": "git@github.com:samhvw8/dotfiles.git",
+  "githubUrl": "https://github.com/samhvw8/dotfiles/tree/master/dot_claude/skills/mobile-development",
+  "hasMarketplace": false,
+  "id": "samhvw8-dotfiles-dot-claude-skills-mobile-development-skill-md",
+  "name": "mobile-development",
+  "path": "SKILL.md",
+  "repository": "samhvw8/dotfiles",
+  "skills_zip_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.zip",
+  "stars": 5,
+  "tarball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/tarball",
+  "tarball_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765249754,
+  "updatedAtIso": "2025-12-09T03:09:14+00:00",
+  "zipball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/zipball"
+}

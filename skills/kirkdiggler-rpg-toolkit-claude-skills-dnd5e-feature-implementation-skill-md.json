@@ -1,0 +1,23 @@
+{
+  "author": "KirkDiggler",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/302017?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use when implementing D&D 5e features, spells, or conditions - provides structure, definition of done, and combat log output pattern",
+  "forks": 0,
+  "git_clone_https": "https://github.com/KirkDiggler/rpg-toolkit.git",
+  "git_clone_ssh": "git@github.com:KirkDiggler/rpg-toolkit.git",
+  "githubUrl": "https://github.com/KirkDiggler/rpg-toolkit/tree/main/.claude/skills/dnd5e-feature-implementation",
+  "hasMarketplace": false,
+  "id": "kirkdiggler-rpg-toolkit-claude-skills-dnd5e-feature-implementation-skill-md",
+  "name": "dnd5e-feature-implementation",
+  "path": "SKILL.md",
+  "repository": "KirkDiggler/rpg-toolkit",
+  "skills_zip_url": "https://github.com/KirkDiggler/rpg-toolkit/archive/refs/heads/main.zip",
+  "stars": 2,
+  "tarball_api_url": "https://api.github.com/repos/KirkDiggler/rpg-toolkit/tarball",
+  "tarball_url": "https://github.com/KirkDiggler/rpg-toolkit/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764658461,
+  "updatedAtIso": "2025-12-02T06:54:21+00:00",
+  "zipball_api_url": "https://api.github.com/repos/KirkDiggler/rpg-toolkit/zipball"
+}

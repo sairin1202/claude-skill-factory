@@ -1,0 +1,23 @@
+{
+  "author": "RogueRope",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/19307038?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Professional illustrator with expert knowledge of the image generation script, image conversion tools, and layout design. Use when creating visual assets, generating images with specific styles, converting image formats, composing layouts, or designing visual compositions.",
+  "forks": 2,
+  "git_clone_https": "https://github.com/RogueRope/docs.git",
+  "git_clone_ssh": "git@github.com:RogueRope/docs.git",
+  "githubUrl": "https://github.com/RogueRope/docs/tree/master/.claude/skills/image-illustrator",
+  "hasMarketplace": false,
+  "id": "roguerope-docs-claude-skills-image-illustrator-skill-md",
+  "name": "image-illustrator",
+  "path": "SKILL.md",
+  "repository": "RogueRope/docs",
+  "skills_zip_url": "https://github.com/RogueRope/docs/archive/refs/heads/main.zip",
+  "stars": 2,
+  "tarball_api_url": "https://api.github.com/repos/RogueRope/docs/tarball",
+  "tarball_url": "https://github.com/RogueRope/docs/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763827521,
+  "updatedAtIso": "2025-11-22T16:05:21+00:00",
+  "zipball_api_url": "https://api.github.com/repos/RogueRope/docs/zipball"
+}

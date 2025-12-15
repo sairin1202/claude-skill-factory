@@ -1,0 +1,23 @@
+{
+  "author": "samhvw8",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/12538214?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "\"Claude Code CLI tool expertise. Features: autonomous coding, slash commands, MCP servers, Agent Skills, hooks, plugins, CI/CD integration. Capabilities: setup/config, troubleshooting, skill creation, MCP integration, enterprise deployment, workflow automation. Actions: configure, troubleshoot, create, deploy, integrate Claude Code. Keywords: Claude Code, Anthropic, CLI tool, slash command, MCP server, Agent Skill, hook, plugin, CI/CD, enterprise, CLAUDE.md, agentic coding, terminal tool, workflow automation, code generation, skill creation, configuration, authentication, API key. Use when: learning Claude Code features, configuring settings, creating skills/hooks, setting up MCP servers, troubleshooting issues, CI/CD integration, enterprise deployment questions.\"",
+  "forks": 2,
+  "git_clone_https": "https://github.com/samhvw8/dotfiles.git",
+  "git_clone_ssh": "git@github.com:samhvw8/dotfiles.git",
+  "githubUrl": "https://github.com/samhvw8/dotfiles/tree/master/dot_claude/skills/claude-code",
+  "hasMarketplace": false,
+  "id": "samhvw8-dotfiles-dot-claude-skills-claude-code-skill-md",
+  "name": "claude-code",
+  "path": "SKILL.md",
+  "repository": "samhvw8/dotfiles",
+  "skills_zip_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.zip",
+  "stars": 5,
+  "tarball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/tarball",
+  "tarball_url": "https://github.com/samhvw8/dotfiles/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765249754,
+  "updatedAtIso": "2025-12-09T03:09:14+00:00",
+  "zipball_api_url": "https://api.github.com/repos/samhvw8/dotfiles/zipball"
+}

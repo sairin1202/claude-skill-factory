@@ -1,0 +1,23 @@
+{
+  "author": "dmccreary",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/674055?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Generate MicroPython programs for the Moving Rainbow LED strip educational project using Raspberry Pi Pico with NeoPixel strips and button controls",
+  "forks": 9,
+  "git_clone_https": "https://github.com/dmccreary/moving-rainbow.git",
+  "git_clone_ssh": "git@github.com:dmccreary/moving-rainbow.git",
+  "githubUrl": "https://github.com/dmccreary/moving-rainbow/tree/master/skills/moving-rainbow",
+  "hasMarketplace": false,
+  "id": "dmccreary-moving-rainbow-skills-moving-rainbow-skill-md",
+  "name": "moving-rainbow",
+  "path": "SKILL.md",
+  "repository": "dmccreary/moving-rainbow",
+  "skills_zip_url": "https://github.com/dmccreary/moving-rainbow/archive/refs/heads/main.zip",
+  "stars": 14,
+  "tarball_api_url": "https://api.github.com/repos/dmccreary/moving-rainbow/tarball",
+  "tarball_url": "https://github.com/dmccreary/moving-rainbow/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1761877251,
+  "updatedAtIso": "2025-10-31T02:20:51+00:00",
+  "zipball_api_url": "https://api.github.com/repos/dmccreary/moving-rainbow/zipball"
+}

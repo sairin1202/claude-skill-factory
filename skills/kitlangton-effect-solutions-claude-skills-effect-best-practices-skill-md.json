@@ -1,0 +1,23 @@
+{
+  "author": "kitlangton",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/7587245?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Guide for building robust Effect TypeScript applications. Use when setting up Effect projects, implementing error handling patterns, configuring TypeScript for Effect, choosing data types, or applying Effect best practices. Critical for ensuring type-safe Effect code and avoiding common pitfalls.",
+  "forks": 0,
+  "git_clone_https": "https://github.com/kitlangton/effect-solutions.git",
+  "git_clone_ssh": "git@github.com:kitlangton/effect-solutions.git",
+  "githubUrl": "https://github.com/kitlangton/effect-solutions/tree/main/.claude/skills/effect-best-practices",
+  "hasMarketplace": false,
+  "id": "kitlangton-effect-solutions-claude-skills-effect-best-practices-skill-md",
+  "name": "effect-best-practices",
+  "path": "SKILL.md",
+  "repository": "kitlangton/effect-solutions",
+  "skills_zip_url": "https://github.com/kitlangton/effect-solutions/archive/refs/heads/main.zip",
+  "stars": 42,
+  "tarball_api_url": "https://api.github.com/repos/kitlangton/effect-solutions/tarball",
+  "tarball_url": "https://github.com/kitlangton/effect-solutions/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763825773,
+  "updatedAtIso": "2025-11-22T15:36:13+00:00",
+  "zipball_api_url": "https://api.github.com/repos/kitlangton/effect-solutions/zipball"
+}

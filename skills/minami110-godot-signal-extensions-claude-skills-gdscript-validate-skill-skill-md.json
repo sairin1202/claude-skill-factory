@@ -1,0 +1,23 @@
+{
+  "author": "minami110",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/24391752?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Validate GDScript changes by refreshing Godot cache and checking diagnostics. Use after creating or editing GDScript files.",
+  "forks": 0,
+  "git_clone_https": "https://github.com/minami110/godot-signal-extensions.git",
+  "git_clone_ssh": "git@github.com:minami110/godot-signal-extensions.git",
+  "githubUrl": "https://github.com/minami110/godot-signal-extensions/tree/main/.claude/skills/gdscript-validate-skill",
+  "hasMarketplace": false,
+  "id": "minami110-godot-signal-extensions-claude-skills-gdscript-validate-skill-skill-md",
+  "name": "gdscript-validate",
+  "path": "SKILL.md",
+  "repository": "minami110/godot-signal-extensions",
+  "skills_zip_url": "https://github.com/minami110/godot-signal-extensions/archive/refs/heads/main.zip",
+  "stars": 17,
+  "tarball_api_url": "https://api.github.com/repos/minami110/godot-signal-extensions/tarball",
+  "tarball_url": "https://github.com/minami110/godot-signal-extensions/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764288361,
+  "updatedAtIso": "2025-11-28T00:06:01+00:00",
+  "zipball_api_url": "https://api.github.com/repos/minami110/godot-signal-extensions/zipball"
+}

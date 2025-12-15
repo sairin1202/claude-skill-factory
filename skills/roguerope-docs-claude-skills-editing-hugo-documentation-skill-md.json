@@ -1,0 +1,23 @@
+{
+  "author": "RogueRope",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/19307038?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Senior editorial review for Hugo documentation sites. Performs comprehensive content audits including structure analysis, quality checks, consistency validation, information architecture review, frontmatter validation, and link integrity. Use when auditing content structure, reviewing sections for editorial quality, getting an overview of site content, checking consistency across docs, identifying gaps or redundancy, or validating information flow.",
+  "forks": 2,
+  "git_clone_https": "https://github.com/RogueRope/docs.git",
+  "git_clone_ssh": "git@github.com:RogueRope/docs.git",
+  "githubUrl": "https://github.com/RogueRope/docs/tree/master/.claude/skills/editing-hugo-documentation",
+  "hasMarketplace": false,
+  "id": "roguerope-docs-claude-skills-editing-hugo-documentation-skill-md",
+  "name": "editing-hugo-documentation",
+  "path": "SKILL.md",
+  "repository": "RogueRope/docs",
+  "skills_zip_url": "https://github.com/RogueRope/docs/archive/refs/heads/main.zip",
+  "stars": 2,
+  "tarball_api_url": "https://api.github.com/repos/RogueRope/docs/tarball",
+  "tarball_url": "https://github.com/RogueRope/docs/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763827521,
+  "updatedAtIso": "2025-11-22T16:05:21+00:00",
+  "zipball_api_url": "https://api.github.com/repos/RogueRope/docs/zipball"
+}

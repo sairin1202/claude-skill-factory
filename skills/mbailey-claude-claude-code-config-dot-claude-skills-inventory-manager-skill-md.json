@@ -1,0 +1,23 @@
+{
+  "author": "mbailey",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/4409?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Personal inventory management system for tracking possessions during decluttering and organization. Uses SQLite database for structured tracking of rooms, categories, items, and processing status. Use when organizing, decluttering, or managing personal belongings.",
+  "forks": 1,
+  "git_clone_https": "https://github.com/mbailey/claude.git",
+  "git_clone_ssh": "git@github.com:mbailey/claude.git",
+  "githubUrl": "https://github.com/mbailey/claude/tree/master/claude-code/config/dot-claude/skills/inventory-manager",
+  "hasMarketplace": false,
+  "id": "mbailey-claude-claude-code-config-dot-claude-skills-inventory-manager-skill-md",
+  "name": "inventory-manager",
+  "path": "SKILL.md",
+  "repository": "mbailey/claude",
+  "skills_zip_url": "https://github.com/mbailey/claude/archive/refs/heads/main.zip",
+  "stars": 4,
+  "tarball_api_url": "https://api.github.com/repos/mbailey/claude/tarball",
+  "tarball_url": "https://github.com/mbailey/claude/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763251044,
+  "updatedAtIso": "2025-11-15T23:57:24+00:00",
+  "zipball_api_url": "https://api.github.com/repos/mbailey/claude/zipball"
+}

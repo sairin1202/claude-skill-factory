@@ -1,0 +1,23 @@
+{
+  "author": "harperreed",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/18504?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use when designing or implementing systems with orchestrators, sub-agents, and tool coordination - guides through architecture patterns, coordination mechanisms, and production-ready implementations for multi-agent workflows",
+  "forks": 42,
+  "git_clone_https": "https://github.com/harperreed/dotfiles.git",
+  "git_clone_ssh": "git@github.com:harperreed/dotfiles.git",
+  "githubUrl": "https://github.com/harperreed/dotfiles/tree/master/.claude/skills/building-multiagent-systems",
+  "hasMarketplace": false,
+  "id": "harperreed-dotfiles-claude-skills-building-multiagent-systems-skill-md",
+  "name": "building-multiagent-systems",
+  "path": "SKILL.md",
+  "repository": "harperreed/dotfiles",
+  "skills_zip_url": "https://github.com/harperreed/dotfiles/archive/refs/heads/main.zip",
+  "stars": 269,
+  "tarball_api_url": "https://api.github.com/repos/harperreed/dotfiles/tarball",
+  "tarball_url": "https://github.com/harperreed/dotfiles/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764305901,
+  "updatedAtIso": "2025-11-28T04:58:21+00:00",
+  "zipball_api_url": "https://api.github.com/repos/harperreed/dotfiles/zipball"
+}

@@ -1,0 +1,23 @@
+{
+  "author": "pgflow-dev",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/189922136?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Summarize all notes in a topic. Use when user says \"overview of [topic]\", \"summarize [topic] [notes]\", \"catch up on [topic]\", \"what's in [topic]\", \"recent [topic] work\", \"remind me about [topic]\".",
+  "forks": 14,
+  "git_clone_https": "https://github.com/pgflow-dev/pgflow.git",
+  "git_clone_ssh": "git@github.com:pgflow-dev/pgflow.git",
+  "githubUrl": "https://github.com/pgflow-dev/pgflow/tree/main/.claude/skills/note-overview",
+  "hasMarketplace": false,
+  "id": "pgflow-dev-pgflow-claude-skills-note-overview-skill-md",
+  "name": "note-overview",
+  "path": "SKILL.md",
+  "repository": "pgflow-dev/pgflow",
+  "skills_zip_url": "https://github.com/pgflow-dev/pgflow/archive/refs/heads/main.zip",
+  "stars": 187,
+  "tarball_api_url": "https://api.github.com/repos/pgflow-dev/pgflow/tarball",
+  "tarball_url": "https://github.com/pgflow-dev/pgflow/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763277023,
+  "updatedAtIso": "2025-11-16T07:10:23+00:00",
+  "zipball_api_url": "https://api.github.com/repos/pgflow-dev/pgflow/zipball"
+}

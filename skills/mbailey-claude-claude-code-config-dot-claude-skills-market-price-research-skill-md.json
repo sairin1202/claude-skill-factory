@@ -1,0 +1,23 @@
+{
+  "author": "mbailey",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/4409?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Research fair market prices for second-hand items in Melbourne, Australia by analyzing recent sold listings on eBay.com.au. Use when users ask about pricing, value, or \"what's it worth\" for used items.",
+  "forks": 1,
+  "git_clone_https": "https://github.com/mbailey/claude.git",
+  "git_clone_ssh": "git@github.com:mbailey/claude.git",
+  "githubUrl": "https://github.com/mbailey/claude/tree/master/claude-code/config/dot-claude/skills/market-price-research",
+  "hasMarketplace": false,
+  "id": "mbailey-claude-claude-code-config-dot-claude-skills-market-price-research-skill-md",
+  "name": "market-price-research",
+  "path": "SKILL.md",
+  "repository": "mbailey/claude",
+  "skills_zip_url": "https://github.com/mbailey/claude/archive/refs/heads/main.zip",
+  "stars": 4,
+  "tarball_api_url": "https://api.github.com/repos/mbailey/claude/tarball",
+  "tarball_url": "https://github.com/mbailey/claude/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763251044,
+  "updatedAtIso": "2025-11-15T23:57:24+00:00",
+  "zipball_api_url": "https://api.github.com/repos/mbailey/claude/zipball"
+}

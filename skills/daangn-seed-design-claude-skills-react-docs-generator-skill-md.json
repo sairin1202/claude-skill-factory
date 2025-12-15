@@ -1,0 +1,23 @@
+{
+  "author": "daangn",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/12152522?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Generate React component documentation for SEED Design System. Use when creating new React component docs in ./docs/content/react/components or updating existing implementation documentation. Helps document component APIs, props, installation, and usage examples.",
+  "forks": 35,
+  "git_clone_https": "https://github.com/daangn/seed-design.git",
+  "git_clone_ssh": "git@github.com:daangn/seed-design.git",
+  "githubUrl": "https://github.com/daangn/seed-design/tree/dev/.claude/skills/react-docs-generator",
+  "hasMarketplace": false,
+  "id": "daangn-seed-design-claude-skills-react-docs-generator-skill-md",
+  "name": "react-docs-generator",
+  "path": "SKILL.md",
+  "repository": "daangn/seed-design",
+  "skills_zip_url": "https://github.com/daangn/seed-design/archive/refs/heads/main.zip",
+  "stars": 789,
+  "tarball_api_url": "https://api.github.com/repos/daangn/seed-design/tarball",
+  "tarball_url": "https://github.com/daangn/seed-design/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764075808,
+  "updatedAtIso": "2025-11-25T13:03:28+00:00",
+  "zipball_api_url": "https://api.github.com/repos/daangn/seed-design/zipball"
+}

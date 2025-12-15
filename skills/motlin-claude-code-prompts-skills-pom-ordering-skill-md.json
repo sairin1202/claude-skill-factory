@@ -1,0 +1,23 @@
+{
+  "author": "motlin",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/244258?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Enforce Maven POM dependency ordering rules. This skill should be used when editing pom.xml files.",
+  "forks": 5,
+  "git_clone_https": "https://github.com/motlin/claude-code-prompts.git",
+  "git_clone_ssh": "git@github.com:motlin/claude-code-prompts.git",
+  "githubUrl": "https://github.com/motlin/claude-code-prompts/tree/main/skills/pom-ordering",
+  "hasMarketplace": false,
+  "id": "motlin-claude-code-prompts-skills-pom-ordering-skill-md",
+  "name": "pom-ordering",
+  "path": "SKILL.md",
+  "repository": "motlin/claude-code-prompts",
+  "skills_zip_url": "https://github.com/motlin/claude-code-prompts/archive/refs/heads/main.zip",
+  "stars": 13,
+  "tarball_api_url": "https://api.github.com/repos/motlin/claude-code-prompts/tarball",
+  "tarball_url": "https://github.com/motlin/claude-code-prompts/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763080177,
+  "updatedAtIso": "2025-11-14T00:29:37+00:00",
+  "zipball_api_url": "https://api.github.com/repos/motlin/claude-code-prompts/zipball"
+}

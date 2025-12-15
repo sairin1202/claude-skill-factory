@@ -1,0 +1,23 @@
+{
+  "author": "raas-dev",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/52981125?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use when creating or developing anything, before writing code or implementation plans - refines rough ideas into fully-formed designs through structured Socratic questioning, alternative exploration, and incremental validation",
+  "forks": 4,
+  "git_clone_https": "https://github.com/raas-dev/configent.git",
+  "git_clone_ssh": "git@github.com:raas-dev/configent.git",
+  "githubUrl": "https://github.com/raas-dev/configent/tree/main/etc/claude-code/skills/brainstorming",
+  "hasMarketplace": false,
+  "id": "raas-dev-configent-etc-claude-code-skills-brainstorming-skill-md",
+  "name": "brainstorming",
+  "path": "SKILL.md",
+  "repository": "raas-dev/configent",
+  "skills_zip_url": "https://github.com/raas-dev/configent/archive/refs/heads/main.zip",
+  "stars": 17,
+  "tarball_api_url": "https://api.github.com/repos/raas-dev/configent/tarball",
+  "tarball_url": "https://github.com/raas-dev/configent/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764094014,
+  "updatedAtIso": "2025-11-25T18:06:54+00:00",
+  "zipball_api_url": "https://api.github.com/repos/raas-dev/configent/zipball"
+}

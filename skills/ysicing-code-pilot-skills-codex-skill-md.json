@@ -1,0 +1,23 @@
+{
+  "author": "ysicing",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/8605565?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Execute Codex CLI for code analysis, refactoring, and automated code changes. Use when you need to delegate complex code tasks to Codex AI with file references (@syntax) and structured output.",
+  "forks": 2,
+  "git_clone_https": "https://github.com/ysicing/code-pilot.git",
+  "git_clone_ssh": "git@github.com:ysicing/code-pilot.git",
+  "githubUrl": "https://github.com/ysicing/code-pilot/tree/master/skills/codex",
+  "hasMarketplace": false,
+  "id": "ysicing-code-pilot-skills-codex-skill-md",
+  "name": "codex",
+  "path": "SKILL.md",
+  "repository": "ysicing/code-pilot",
+  "skills_zip_url": "https://github.com/ysicing/code-pilot/archive/refs/heads/main.zip",
+  "stars": 32,
+  "tarball_api_url": "https://api.github.com/repos/ysicing/code-pilot/tarball",
+  "tarball_url": "https://github.com/ysicing/code-pilot/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763444684,
+  "updatedAtIso": "2025-11-18T05:44:44+00:00",
+  "zipball_api_url": "https://api.github.com/repos/ysicing/code-pilot/zipball"
+}

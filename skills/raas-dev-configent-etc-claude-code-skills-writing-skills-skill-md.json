@@ -1,0 +1,23 @@
+{
+  "author": "raas-dev",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/52981125?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment - applies TDD to process documentation by testing with subagents before writing, iterating until bulletproof against rationalization",
+  "forks": 4,
+  "git_clone_https": "https://github.com/raas-dev/configent.git",
+  "git_clone_ssh": "git@github.com:raas-dev/configent.git",
+  "githubUrl": "https://github.com/raas-dev/configent/tree/main/etc/claude-code/skills/writing-skills",
+  "hasMarketplace": false,
+  "id": "raas-dev-configent-etc-claude-code-skills-writing-skills-skill-md",
+  "name": "writing-skills",
+  "path": "SKILL.md",
+  "repository": "raas-dev/configent",
+  "skills_zip_url": "https://github.com/raas-dev/configent/archive/refs/heads/main.zip",
+  "stars": 17,
+  "tarball_api_url": "https://api.github.com/repos/raas-dev/configent/tarball",
+  "tarball_url": "https://github.com/raas-dev/configent/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764094014,
+  "updatedAtIso": "2025-11-25T18:06:54+00:00",
+  "zipball_api_url": "https://api.github.com/repos/raas-dev/configent/zipball"
+}

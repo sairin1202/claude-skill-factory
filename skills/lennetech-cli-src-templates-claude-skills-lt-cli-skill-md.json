@@ -1,0 +1,23 @@
+{
+  "author": "lenneTech",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/51728218?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Expert assistance with lenne.tech CLI for Git operations and Fullstack initialization. IMPORTANT - For ALL NestJS server development (modules, objects, properties), use the nest-server-generator skill instead, even for simple tasks. This skill handles only lt git commands and lt fullstack init.",
+  "forks": 2,
+  "git_clone_https": "https://github.com/lenneTech/cli.git",
+  "git_clone_ssh": "git@github.com:lenneTech/cli.git",
+  "githubUrl": "https://github.com/lenneTech/cli/tree/main/src/templates/claude-skills/lt-cli",
+  "hasMarketplace": false,
+  "id": "lennetech-cli-src-templates-claude-skills-lt-cli-skill-md",
+  "name": "lt-cli",
+  "path": "SKILL.md",
+  "repository": "lenneTech/cli",
+  "skills_zip_url": "https://github.com/lenneTech/cli/archive/refs/heads/main.zip",
+  "stars": 10,
+  "tarball_api_url": "https://api.github.com/repos/lenneTech/cli/tarball",
+  "tarball_url": "https://github.com/lenneTech/cli/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1762906969,
+  "updatedAtIso": "2025-11-12T00:22:49+00:00",
+  "zipball_api_url": "https://api.github.com/repos/lenneTech/cli/zipball"
+}

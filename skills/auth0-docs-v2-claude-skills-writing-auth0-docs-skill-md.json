@@ -1,0 +1,23 @@
+{
+  "author": "auth0",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/2824157?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use when authoring new documentation or fixing style/formatting violations in Auth0 docs-v2 repository - enforces Auth0 Docs Style Guide for terminology, voice/tone, admonitions, placeholders, capitalization, and translation readiness (not for reading/understanding docs)",
+  "forks": 28,
+  "git_clone_https": "https://github.com/auth0/docs-v2.git",
+  "git_clone_ssh": "git@github.com:auth0/docs-v2.git",
+  "githubUrl": "https://github.com/auth0/docs-v2/tree/main/.claude/skills/writing-auth0-docs",
+  "hasMarketplace": false,
+  "id": "auth0-docs-v2-claude-skills-writing-auth0-docs-skill-md",
+  "name": "writing-auth0-docs",
+  "path": "SKILL.md",
+  "repository": "auth0/docs-v2",
+  "skills_zip_url": "https://github.com/auth0/docs-v2/archive/refs/heads/main.zip",
+  "stars": 10,
+  "tarball_api_url": "https://api.github.com/repos/auth0/docs-v2/tarball",
+  "tarball_url": "https://github.com/auth0/docs-v2/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764200213,
+  "updatedAtIso": "2025-11-26T23:36:53+00:00",
+  "zipball_api_url": "https://api.github.com/repos/auth0/docs-v2/zipball"
+}

@@ -1,0 +1,23 @@
+{
+  "author": "taketwo",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/1241736?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use when creating standalone executable Python scripts with dependencies. This skill applies when users request scripts that should run independently with their own dependency management, using Python's inline script metadata format (PEP 723).",
+  "forks": 3,
+  "git_clone_https": "https://github.com/taketwo/mcf.git",
+  "git_clone_ssh": "git@github.com:taketwo/mcf.git",
+  "githubUrl": "https://github.com/taketwo/mcf/tree/master/misc/packages/claude-code/config/skills/uv-script-creator",
+  "hasMarketplace": false,
+  "id": "taketwo-mcf-misc-packages-claude-code-config-skills-uv-script-creator-skill-md",
+  "name": "uv-script-creator",
+  "path": "SKILL.md",
+  "repository": "taketwo/mcf",
+  "skills_zip_url": "https://github.com/taketwo/mcf/archive/refs/heads/main.zip",
+  "stars": 4,
+  "tarball_api_url": "https://api.github.com/repos/taketwo/mcf/tarball",
+  "tarball_url": "https://github.com/taketwo/mcf/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763447468,
+  "updatedAtIso": "2025-11-18T06:31:08+00:00",
+  "zipball_api_url": "https://api.github.com/repos/taketwo/mcf/zipball"
+}

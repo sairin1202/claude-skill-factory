@@ -1,0 +1,23 @@
+{
+  "author": "Qredence",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/148253410?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+  "forks": 9,
+  "git_clone_https": "https://github.com/Qredence/agentic-fleet.git",
+  "git_clone_ssh": "git@github.com:Qredence/agentic-fleet.git",
+  "githubUrl": "https://github.com/Qredence/agentic-fleet/tree/main/.claude/skills/webapp-testing",
+  "hasMarketplace": false,
+  "id": "qredence-agentic-fleet-claude-skills-webapp-testing-skill-md",
+  "name": "webapp-testing",
+  "path": "SKILL.md",
+  "repository": "Qredence/agentic-fleet",
+  "skills_zip_url": "https://github.com/Qredence/agentic-fleet/archive/refs/heads/main.zip",
+  "stars": 86,
+  "tarball_api_url": "https://api.github.com/repos/Qredence/agentic-fleet/tarball",
+  "tarball_url": "https://github.com/Qredence/agentic-fleet/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764117554,
+  "updatedAtIso": "2025-11-26T00:39:14+00:00",
+  "zipball_api_url": "https://api.github.com/repos/Qredence/agentic-fleet/zipball"
+}

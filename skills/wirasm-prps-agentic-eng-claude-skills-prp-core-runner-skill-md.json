@@ -1,0 +1,23 @@
+{
+  "author": "Wirasm",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/152263317?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Orchestrate complete PRP workflow from feature request to pull request. Run create branch, create PRP, execute implementation, commit changes, and create PR in sequence. Use when implementing features using PRP methodology or when user requests full PRP workflow.",
+  "forks": 536,
+  "git_clone_https": "https://github.com/Wirasm/PRPs-agentic-eng.git",
+  "git_clone_ssh": "git@github.com:Wirasm/PRPs-agentic-eng.git",
+  "githubUrl": "https://github.com/Wirasm/PRPs-agentic-eng/tree/development/.claude/skills/prp-core-runner",
+  "hasMarketplace": true,
+  "id": "wirasm-prps-agentic-eng-claude-skills-prp-core-runner-skill-md",
+  "name": "prp-core-runner",
+  "path": "SKILL.md",
+  "repository": "Wirasm/PRPs-agentic-eng",
+  "skills_zip_url": "https://github.com/Wirasm/PRPs-agentic-eng/archive/refs/heads/main.zip",
+  "stars": 1737,
+  "tarball_api_url": "https://api.github.com/repos/Wirasm/PRPs-agentic-eng/tarball",
+  "tarball_url": "https://github.com/Wirasm/PRPs-agentic-eng/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1761310468,
+  "updatedAtIso": "2025-10-24T12:54:28+00:00",
+  "zipball_api_url": "https://api.github.com/repos/Wirasm/PRPs-agentic-eng/zipball"
+}

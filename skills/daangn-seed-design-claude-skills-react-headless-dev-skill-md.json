@@ -1,0 +1,23 @@
+{
+  "author": "daangn",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/12152522?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "SEED React Headless component development specialist. Use when developing unstyled, logic-only components in packages/react-headless folder. Focuses on data-driven primitives, custom hooks, and state management without styling concerns.",
+  "forks": 35,
+  "git_clone_https": "https://github.com/daangn/seed-design.git",
+  "git_clone_ssh": "git@github.com:daangn/seed-design.git",
+  "githubUrl": "https://github.com/daangn/seed-design/tree/dev/.claude/skills/react-headless-dev",
+  "hasMarketplace": false,
+  "id": "daangn-seed-design-claude-skills-react-headless-dev-skill-md",
+  "name": "react-headless-dev",
+  "path": "SKILL.md",
+  "repository": "daangn/seed-design",
+  "skills_zip_url": "https://github.com/daangn/seed-design/archive/refs/heads/main.zip",
+  "stars": 789,
+  "tarball_api_url": "https://api.github.com/repos/daangn/seed-design/tarball",
+  "tarball_url": "https://github.com/daangn/seed-design/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764075808,
+  "updatedAtIso": "2025-11-25T13:03:28+00:00",
+  "zipball_api_url": "https://api.github.com/repos/daangn/seed-design/zipball"
+}

@@ -1,0 +1,23 @@
+{
+  "author": "mbailey",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/4409?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Configure and troubleshoot TypeScript testing with NX and Vite. Use this skill when working with test configuration, coverage reporting, or debugging test execution issues in TypeScript projects using NX monorepo structure with Vite/Vitest test runner.",
+  "forks": 1,
+  "git_clone_https": "https://github.com/mbailey/claude.git",
+  "git_clone_ssh": "git@github.com:mbailey/claude.git",
+  "githubUrl": "https://github.com/mbailey/claude/tree/master/claude-code/config/dot-claude/skills/typescript-testing",
+  "hasMarketplace": false,
+  "id": "mbailey-claude-claude-code-config-dot-claude-skills-typescript-testing-skill-md",
+  "name": "typescript-testing",
+  "path": "SKILL.md",
+  "repository": "mbailey/claude",
+  "skills_zip_url": "https://github.com/mbailey/claude/archive/refs/heads/main.zip",
+  "stars": 4,
+  "tarball_api_url": "https://api.github.com/repos/mbailey/claude/tarball",
+  "tarball_url": "https://github.com/mbailey/claude/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763251044,
+  "updatedAtIso": "2025-11-15T23:57:24+00:00",
+  "zipball_api_url": "https://api.github.com/repos/mbailey/claude/zipball"
+}

@@ -1,0 +1,23 @@
+{
+  "author": "ortall0201",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/169134323?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Expert guide for Kaggle 5-Day AI Agents Intensive course materials (Day 1-5), VaaS capstone project, Google ADK, A2A protocol, multi-agent systems, and competition submission. Use when user asks about agent architectures, tools, memory, evaluation, A2A communication, VaaS business model, or capstone implementation.",
+  "forks": 9,
+  "git_clone_https": "https://github.com/ortall0201/ai-agents-intensive-2025-google-challenge.git",
+  "git_clone_ssh": "git@github.com:ortall0201/ai-agents-intensive-2025-google-challenge.git",
+  "githubUrl": "https://github.com/ortall0201/ai-agents-intensive-2025-google-challenge/tree/main/.claude/skills/kaggle-ai-agents-intensive",
+  "hasMarketplace": false,
+  "id": "ortall0201-ai-agents-intensive-2025-google-challenge-claude-skills-kaggle-ai-agents-intensive-skill-md",
+  "name": "kaggle-ai-agents-intensive",
+  "path": "SKILL.md",
+  "repository": "ortall0201/ai-agents-intensive-2025-google-challenge",
+  "skills_zip_url": "https://github.com/ortall0201/ai-agents-intensive-2025-google-challenge/archive/refs/heads/main.zip",
+  "stars": 25,
+  "tarball_api_url": "https://api.github.com/repos/ortall0201/ai-agents-intensive-2025-google-challenge/tarball",
+  "tarball_url": "https://github.com/ortall0201/ai-agents-intensive-2025-google-challenge/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763382944,
+  "updatedAtIso": "2025-11-17T12:35:44+00:00",
+  "zipball_api_url": "https://api.github.com/repos/ortall0201/ai-agents-intensive-2025-google-challenge/zipball"
+}

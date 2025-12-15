@@ -1,0 +1,23 @@
+{
+  "author": "technicalpickles",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/159?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use when checking Buildkite CI status for PRs, branches, or builds - provides workflows for monitoring build status, investigating failures, and handling post-push scenarios with progressive detail disclosure. Use when tempted to use GitHub tools instead of Buildkite-native tools, or when a Buildkite tool fails and you want to fall back to familiar alternatives.",
+  "forks": 6,
+  "git_clone_https": "https://github.com/technicalpickles/dotfiles.git",
+  "git_clone_ssh": "git@github.com:technicalpickles/dotfiles.git",
+  "githubUrl": "https://github.com/technicalpickles/dotfiles/tree/main/home/.claude/skills/buildkite-status",
+  "hasMarketplace": false,
+  "id": "technicalpickles-dotfiles-home-claude-skills-buildkite-status-skill-md",
+  "name": "buildkite-status",
+  "path": "SKILL.md",
+  "repository": "technicalpickles/dotfiles",
+  "skills_zip_url": "https://github.com/technicalpickles/dotfiles/archive/refs/heads/main.zip",
+  "stars": 21,
+  "tarball_api_url": "https://api.github.com/repos/technicalpickles/dotfiles/tarball",
+  "tarball_url": "https://github.com/technicalpickles/dotfiles/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763054984,
+  "updatedAtIso": "2025-11-13T17:29:44+00:00",
+  "zipball_api_url": "https://api.github.com/repos/technicalpickles/dotfiles/zipball"
+}

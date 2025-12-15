@@ -1,0 +1,23 @@
+{
+  "author": "wheels-dev",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/159224?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Generate Wheels ORM models with proper validations, associations, and methods. Use when the user wants to create or modify a Wheels model, add validations, define associations (hasMany, belongsTo, hasManyThrough), or implement custom model methods. Prevents common Wheels-specific errors like mixed argument styles and ensures proper CFML syntax.",
+  "forks": 107,
+  "git_clone_https": "https://github.com/wheels-dev/wheels.git",
+  "git_clone_ssh": "git@github.com:wheels-dev/wheels.git",
+  "githubUrl": "https://github.com/wheels-dev/wheels/tree/develop/.claude/skills/wheels-model-generator",
+  "hasMarketplace": false,
+  "id": "wheels-dev-wheels-claude-skills-wheels-model-generator-skill-md",
+  "name": "wheels-model-generator",
+  "path": "SKILL.md",
+  "repository": "wheels-dev/wheels",
+  "skills_zip_url": "https://github.com/wheels-dev/wheels/archive/refs/heads/main.zip",
+  "stars": 200,
+  "tarball_api_url": "https://api.github.com/repos/wheels-dev/wheels/tarball",
+  "tarball_url": "https://github.com/wheels-dev/wheels/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765548036,
+  "updatedAtIso": "2025-12-12T14:00:36+00:00",
+  "zipball_api_url": "https://api.github.com/repos/wheels-dev/wheels/zipball"
+}

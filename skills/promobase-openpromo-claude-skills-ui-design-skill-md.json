@@ -1,0 +1,23 @@
+{
+  "author": "promobase",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/202353220?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "instructions for OpenPromo's design principles when desigining user flows/product surfaces on OpenPromo dashboard or www.",
+  "forks": 3,
+  "git_clone_https": "https://github.com/promobase/openpromo.git",
+  "git_clone_ssh": "git@github.com:promobase/openpromo.git",
+  "githubUrl": "https://github.com/promobase/openpromo/tree/production/.claude/skills/ui_design",
+  "hasMarketplace": false,
+  "id": "promobase-openpromo-claude-skills-ui-design-skill-md",
+  "name": "ui-design",
+  "path": "SKILL.md",
+  "repository": "promobase/openpromo",
+  "skills_zip_url": "https://github.com/promobase/openpromo/archive/refs/heads/main.zip",
+  "stars": 5,
+  "tarball_api_url": "https://api.github.com/repos/promobase/openpromo/tarball",
+  "tarball_url": "https://github.com/promobase/openpromo/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765681869,
+  "updatedAtIso": "2025-12-14T03:11:09+00:00",
+  "zipball_api_url": "https://api.github.com/repos/promobase/openpromo/zipball"
+}

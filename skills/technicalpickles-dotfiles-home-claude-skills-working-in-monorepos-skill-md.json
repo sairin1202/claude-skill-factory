@@ -1,0 +1,23 @@
+{
+  "author": "technicalpickles",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/159?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use when working in repositories with multiple subprojects (monorepos) where commands need to run from specific directories - prevents directory confusion, redundant cd commands, and ensures commands execute from correct locations",
+  "forks": 6,
+  "git_clone_https": "https://github.com/technicalpickles/dotfiles.git",
+  "git_clone_ssh": "git@github.com:technicalpickles/dotfiles.git",
+  "githubUrl": "https://github.com/technicalpickles/dotfiles/tree/main/home/.claude/skills/working-in-monorepos",
+  "hasMarketplace": false,
+  "id": "technicalpickles-dotfiles-home-claude-skills-working-in-monorepos-skill-md",
+  "name": "working-in-monorepos",
+  "path": "SKILL.md",
+  "repository": "technicalpickles/dotfiles",
+  "skills_zip_url": "https://github.com/technicalpickles/dotfiles/archive/refs/heads/main.zip",
+  "stars": 21,
+  "tarball_api_url": "https://api.github.com/repos/technicalpickles/dotfiles/tarball",
+  "tarball_url": "https://github.com/technicalpickles/dotfiles/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763054984,
+  "updatedAtIso": "2025-11-13T17:29:44+00:00",
+  "zipball_api_url": "https://api.github.com/repos/technicalpickles/dotfiles/zipball"
+}

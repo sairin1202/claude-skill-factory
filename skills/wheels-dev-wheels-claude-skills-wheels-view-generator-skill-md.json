@@ -1,0 +1,23 @@
+{
+  "author": "wheels-dev",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/159224?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Generate Wheels view templates with proper query handling, form helpers, and association display. Use when creating or modifying views, forms, layouts, or partials. Prevents common view errors like query/array confusion and incorrect form helper usage. Handles index views, show views, form views, and layouts with proper CFML syntax.",
+  "forks": 107,
+  "git_clone_https": "https://github.com/wheels-dev/wheels.git",
+  "git_clone_ssh": "git@github.com:wheels-dev/wheels.git",
+  "githubUrl": "https://github.com/wheels-dev/wheels/tree/develop/.claude/skills/wheels-view-generator",
+  "hasMarketplace": false,
+  "id": "wheels-dev-wheels-claude-skills-wheels-view-generator-skill-md",
+  "name": "wheels-view-generator",
+  "path": "SKILL.md",
+  "repository": "wheels-dev/wheels",
+  "skills_zip_url": "https://github.com/wheels-dev/wheels/archive/refs/heads/main.zip",
+  "stars": 200,
+  "tarball_api_url": "https://api.github.com/repos/wheels-dev/wheels/tarball",
+  "tarball_url": "https://github.com/wheels-dev/wheels/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765548036,
+  "updatedAtIso": "2025-12-12T14:00:36+00:00",
+  "zipball_api_url": "https://api.github.com/repos/wheels-dev/wheels/zipball"
+}

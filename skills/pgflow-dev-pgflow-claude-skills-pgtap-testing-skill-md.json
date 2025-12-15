@@ -1,0 +1,23 @@
+{
+  "author": "pgflow-dev",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/189922136?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Guide pgTAP test writing in pgflow. Use when user asks to create tests, write tests, add tests, create test files, fix tests, improve tests, add missing tests, create realtime tests, write database tests, test SQL functions, test broadcast events, test realtime events, add test coverage, create step tests, create run tests, test pgflow functions, or asks how to test database scenarios. Provides test patterns, helper functions, and realtime event testing examples. Use for any pgTAP test creation or modification.",
+  "forks": 14,
+  "git_clone_https": "https://github.com/pgflow-dev/pgflow.git",
+  "git_clone_ssh": "git@github.com:pgflow-dev/pgflow.git",
+  "githubUrl": "https://github.com/pgflow-dev/pgflow/tree/main/.claude/skills/pgtap-testing",
+  "hasMarketplace": false,
+  "id": "pgflow-dev-pgflow-claude-skills-pgtap-testing-skill-md",
+  "name": "pgtap-testing",
+  "path": "SKILL.md",
+  "repository": "pgflow-dev/pgflow",
+  "skills_zip_url": "https://github.com/pgflow-dev/pgflow/archive/refs/heads/main.zip",
+  "stars": 187,
+  "tarball_api_url": "https://api.github.com/repos/pgflow-dev/pgflow/tarball",
+  "tarball_url": "https://github.com/pgflow-dev/pgflow/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763277023,
+  "updatedAtIso": "2025-11-16T07:10:23+00:00",
+  "zipball_api_url": "https://api.github.com/repos/pgflow-dev/pgflow/zipball"
+}

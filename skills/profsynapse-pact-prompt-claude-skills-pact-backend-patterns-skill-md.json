@@ -1,0 +1,23 @@
+{
+  "author": "ProfSynapse",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/131487882?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "|",
+  "forks": 9,
+  "git_clone_https": "https://github.com/ProfSynapse/PACT-prompt.git",
+  "git_clone_ssh": "git@github.com:ProfSynapse/PACT-prompt.git",
+  "githubUrl": "https://github.com/ProfSynapse/PACT-prompt/tree/main/.claude/skills/pact-backend-patterns",
+  "hasMarketplace": false,
+  "id": "profsynapse-pact-prompt-claude-skills-pact-backend-patterns-skill-md",
+  "name": "pact-backend-patterns",
+  "path": "SKILL.md",
+  "repository": "ProfSynapse/PACT-prompt",
+  "skills_zip_url": "https://github.com/ProfSynapse/PACT-prompt/archive/refs/heads/main.zip",
+  "stars": 34,
+  "tarball_api_url": "https://api.github.com/repos/ProfSynapse/PACT-prompt/tarball",
+  "tarball_url": "https://github.com/ProfSynapse/PACT-prompt/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765234337,
+  "updatedAtIso": "2025-12-08T22:52:17+00:00",
+  "zipball_api_url": "https://api.github.com/repos/ProfSynapse/PACT-prompt/zipball"
+}

@@ -1,0 +1,23 @@
+{
+  "author": "dmccreary",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/674055?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Create an educational MicroSim using the vis-network JavaScript library.  Each MicroSim is a directory located in the /docs/sims folder.  It has a main.html file that can be referenced with an iframe.  The main.html file imports the main JavaScript code to run the educational MicroSim.",
+  "forks": 3,
+  "git_clone_https": "https://github.com/dmccreary/microsims.git",
+  "git_clone_ssh": "git@github.com:dmccreary/microsims.git",
+  "githubUrl": "https://github.com/dmccreary/microsims/tree/main/skills/vis-network",
+  "hasMarketplace": false,
+  "id": "dmccreary-microsims-skills-vis-network-skill-md",
+  "name": "microsim-vis-network",
+  "path": "SKILL.md",
+  "repository": "dmccreary/microsims",
+  "skills_zip_url": "https://github.com/dmccreary/microsims/archive/refs/heads/main.zip",
+  "stars": 4,
+  "tarball_api_url": "https://api.github.com/repos/dmccreary/microsims/tarball",
+  "tarball_url": "https://github.com/dmccreary/microsims/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763645925,
+  "updatedAtIso": "2025-11-20T13:38:45+00:00",
+  "zipball_api_url": "https://api.github.com/repos/dmccreary/microsims/zipball"
+}

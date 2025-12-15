@@ -1,0 +1,23 @@
+{
+  "author": "fulcrologic",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/30102823?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Automatically manage and use nREPL servers to run/evaluate Clojure code and tests.",
+  "forks": 7,
+  "git_clone_https": "https://github.com/fulcrologic/fulcro-spec.git",
+  "git_clone_ssh": "git@github.com:fulcrologic/fulcro-spec.git",
+  "githubUrl": "https://github.com/fulcrologic/fulcro-spec/tree/main/.claude/skills/clojure-repl",
+  "hasMarketplace": false,
+  "id": "fulcrologic-fulcro-spec-claude-skills-clojure-repl-skill-md",
+  "name": "clojure-repl",
+  "path": "SKILL.md",
+  "repository": "fulcrologic/fulcro-spec",
+  "skills_zip_url": "https://github.com/fulcrologic/fulcro-spec/archive/refs/heads/main.zip",
+  "stars": 46,
+  "tarball_api_url": "https://api.github.com/repos/fulcrologic/fulcro-spec/tarball",
+  "tarball_url": "https://github.com/fulcrologic/fulcro-spec/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763697988,
+  "updatedAtIso": "2025-11-21T04:06:28+00:00",
+  "zipball_api_url": "https://api.github.com/repos/fulcrologic/fulcro-spec/zipball"
+}

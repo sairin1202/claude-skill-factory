@@ -1,0 +1,23 @@
+{
+  "author": "Jaesun23",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/93811182?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "DNA v4.0 소프트웨어 설계 방법론. 새 소프트웨어 프로젝트를 아이디어에서 구현까지 체계적으로 설계할 때 사용. Stage 1(핵심 정의) → Stage 2(구조 설계) → Stage 3(ADR) → Stage 4(DNA 계획) → Stage 5(DNA 구현) → Stage 6(표준) → Stage 7(청사진) → Stage 8(작업분해) → Stage 9(체크리스트) 순서로 진행. Context Rot 방지와 레고블럭 전략이 핵심.",
+  "forks": 0,
+  "git_clone_https": "https://github.com/Jaesun23/spark-claude.git",
+  "git_clone_ssh": "git@github.com:Jaesun23/spark-claude.git",
+  "githubUrl": "https://github.com/Jaesun23/spark-claude/tree/main/skills/dna-methodology",
+  "hasMarketplace": false,
+  "id": "jaesun23-spark-claude-skills-dna-methodology-skill-md",
+  "name": "dna-methodology",
+  "path": "SKILL.md",
+  "repository": "Jaesun23/spark-claude",
+  "skills_zip_url": "https://github.com/Jaesun23/spark-claude/archive/refs/heads/main.zip",
+  "stars": 5,
+  "tarball_api_url": "https://api.github.com/repos/Jaesun23/spark-claude/tarball",
+  "tarball_url": "https://github.com/Jaesun23/spark-claude/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763536030,
+  "updatedAtIso": "2025-11-19T07:07:10+00:00",
+  "zipball_api_url": "https://api.github.com/repos/Jaesun23/spark-claude/zipball"
+}

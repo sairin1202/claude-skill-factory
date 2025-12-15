@@ -1,0 +1,23 @@
+{
+  "author": "raas-dev",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/52981125?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp. Test pages, fill forms, take screenshots, check responsive design, validate UX, test login flows, check links, automate any browser task. Use when user wants to test websites, automate browser interactions, validate web functionality, or perform any browser-based testing.",
+  "forks": 4,
+  "git_clone_https": "https://github.com/raas-dev/configent.git",
+  "git_clone_ssh": "git@github.com:raas-dev/configent.git",
+  "githubUrl": "https://github.com/raas-dev/configent/tree/main/etc/claude-code/skills/playwright-skill",
+  "hasMarketplace": false,
+  "id": "raas-dev-configent-etc-claude-code-skills-playwright-skill-skill-md",
+  "name": "playwright-skill",
+  "path": "SKILL.md",
+  "repository": "raas-dev/configent",
+  "skills_zip_url": "https://github.com/raas-dev/configent/archive/refs/heads/main.zip",
+  "stars": 17,
+  "tarball_api_url": "https://api.github.com/repos/raas-dev/configent/tarball",
+  "tarball_url": "https://github.com/raas-dev/configent/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764094014,
+  "updatedAtIso": "2025-11-25T18:06:54+00:00",
+  "zipball_api_url": "https://api.github.com/repos/raas-dev/configent/zipball"
+}

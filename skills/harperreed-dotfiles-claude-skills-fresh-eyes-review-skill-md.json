@@ -1,0 +1,23 @@
+{
+  "author": "harperreed",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/18504?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use before git commit, before PR creation, before declaring done - mandatory final sanity check after tests pass; catches SQL injection, security vulnerabilities, edge cases, and business logic errors that slip through despite passing tests; the last line of defense before code ships",
+  "forks": 42,
+  "git_clone_https": "https://github.com/harperreed/dotfiles.git",
+  "git_clone_ssh": "git@github.com:harperreed/dotfiles.git",
+  "githubUrl": "https://github.com/harperreed/dotfiles/tree/master/.claude/skills/fresh-eyes-review",
+  "hasMarketplace": false,
+  "id": "harperreed-dotfiles-claude-skills-fresh-eyes-review-skill-md",
+  "name": "fresh-eyes-review",
+  "path": "SKILL.md",
+  "repository": "harperreed/dotfiles",
+  "skills_zip_url": "https://github.com/harperreed/dotfiles/archive/refs/heads/main.zip",
+  "stars": 269,
+  "tarball_api_url": "https://api.github.com/repos/harperreed/dotfiles/tarball",
+  "tarball_url": "https://github.com/harperreed/dotfiles/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764305901,
+  "updatedAtIso": "2025-11-28T04:58:21+00:00",
+  "zipball_api_url": "https://api.github.com/repos/harperreed/dotfiles/zipball"
+}

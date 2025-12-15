@@ -1,0 +1,23 @@
+{
+  "author": "mbailey",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/4409?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Creating live-coded algorithmic music and ambient soundscapes using Strudel pattern language. Use this skill when the user asks to create music, generate soundscapes, build ambient tracks, or work with live coding music patterns. This skill helps with setting up Strudel with Neovim integration and composing music using pattern-based programming.",
+  "forks": 1,
+  "git_clone_https": "https://github.com/mbailey/claude.git",
+  "git_clone_ssh": "git@github.com:mbailey/claude.git",
+  "githubUrl": "https://github.com/mbailey/claude/tree/master/claude-code/config/dot-claude/skills/strudel-music",
+  "hasMarketplace": false,
+  "id": "mbailey-claude-claude-code-config-dot-claude-skills-strudel-music-skill-md",
+  "name": "strudel-music",
+  "path": "SKILL.md",
+  "repository": "mbailey/claude",
+  "skills_zip_url": "https://github.com/mbailey/claude/archive/refs/heads/main.zip",
+  "stars": 4,
+  "tarball_api_url": "https://api.github.com/repos/mbailey/claude/tarball",
+  "tarball_url": "https://github.com/mbailey/claude/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763251044,
+  "updatedAtIso": "2025-11-15T23:57:24+00:00",
+  "zipball_api_url": "https://api.github.com/repos/mbailey/claude/zipball"
+}

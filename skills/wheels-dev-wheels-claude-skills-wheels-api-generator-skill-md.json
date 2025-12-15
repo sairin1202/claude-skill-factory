@@ -1,0 +1,23 @@
+{
+  "author": "wheels-dev",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/159224?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Generate RESTful API controllers with JSON responses, proper HTTP status codes, and API authentication. Use when creating API endpoints, JSON APIs, or web services. Ensures proper REST conventions and error handling.",
+  "forks": 107,
+  "git_clone_https": "https://github.com/wheels-dev/wheels.git",
+  "git_clone_ssh": "git@github.com:wheels-dev/wheels.git",
+  "githubUrl": "https://github.com/wheels-dev/wheels/tree/develop/.claude/skills/wheels-api-generator",
+  "hasMarketplace": false,
+  "id": "wheels-dev-wheels-claude-skills-wheels-api-generator-skill-md",
+  "name": "wheels-api-generator",
+  "path": "SKILL.md",
+  "repository": "wheels-dev/wheels",
+  "skills_zip_url": "https://github.com/wheels-dev/wheels/archive/refs/heads/main.zip",
+  "stars": 200,
+  "tarball_api_url": "https://api.github.com/repos/wheels-dev/wheels/tarball",
+  "tarball_url": "https://github.com/wheels-dev/wheels/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765548036,
+  "updatedAtIso": "2025-12-12T14:00:36+00:00",
+  "zipball_api_url": "https://api.github.com/repos/wheels-dev/wheels/zipball"
+}

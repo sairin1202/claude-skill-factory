@@ -1,0 +1,23 @@
+{
+  "author": "etewiah",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/1741198?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Create and manage seed packs for PropertyWebBuilder. Use when creating new scenario-based seed data bundles, adding properties to packs, or setting up new tenant websites with pre-configured content.",
+  "forks": 269,
+  "git_clone_https": "https://github.com/etewiah/property_web_builder.git",
+  "git_clone_ssh": "git@github.com:etewiah/property_web_builder.git",
+  "githubUrl": "https://github.com/etewiah/property_web_builder/tree/master/.claude/skills/seed-packs",
+  "hasMarketplace": false,
+  "id": "etewiah-property-web-builder-claude-skills-seed-packs-skill-md",
+  "name": "seed-packs",
+  "path": "SKILL.md",
+  "repository": "etewiah/property_web_builder",
+  "skills_zip_url": "https://github.com/etewiah/property_web_builder/archive/refs/heads/main.zip",
+  "stars": 582,
+  "tarball_api_url": "https://api.github.com/repos/etewiah/property_web_builder/tarball",
+  "tarball_url": "https://github.com/etewiah/property_web_builder/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765654702,
+  "updatedAtIso": "2025-12-13T19:38:22+00:00",
+  "zipball_api_url": "https://api.github.com/repos/etewiah/property_web_builder/zipball"
+}

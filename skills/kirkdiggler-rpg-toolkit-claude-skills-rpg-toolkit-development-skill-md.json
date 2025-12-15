@@ -1,0 +1,23 @@
+{
+  "author": "KirkDiggler",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/302017?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Use this skill when working on rpg-toolkit codebase - provides architecture patterns, testing guidelines, error handling, and D&D 5e combat mechanics knowledge",
+  "forks": 0,
+  "git_clone_https": "https://github.com/KirkDiggler/rpg-toolkit.git",
+  "git_clone_ssh": "git@github.com:KirkDiggler/rpg-toolkit.git",
+  "githubUrl": "https://github.com/KirkDiggler/rpg-toolkit/tree/main/.claude/skills/rpg-toolkit-development",
+  "hasMarketplace": false,
+  "id": "kirkdiggler-rpg-toolkit-claude-skills-rpg-toolkit-development-skill-md",
+  "name": "rpg-toolkit-development",
+  "path": "SKILL.md",
+  "repository": "KirkDiggler/rpg-toolkit",
+  "skills_zip_url": "https://github.com/KirkDiggler/rpg-toolkit/archive/refs/heads/main.zip",
+  "stars": 2,
+  "tarball_api_url": "https://api.github.com/repos/KirkDiggler/rpg-toolkit/tarball",
+  "tarball_url": "https://github.com/KirkDiggler/rpg-toolkit/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1764658461,
+  "updatedAtIso": "2025-12-02T06:54:21+00:00",
+  "zipball_api_url": "https://api.github.com/repos/KirkDiggler/rpg-toolkit/zipball"
+}

@@ -1,0 +1,23 @@
+{
+  "author": "lenneTech",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/51728218?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "PRIMARY expert for ALL NestJS and @lenne.tech/nest-server tasks. ALWAYS use this skill when working in projects with @lenne.tech/nest-server in package.json dependencies (supports monorepos with projects/*, packages/*, apps/* structure), or when asked about NestJS modules, services, controllers, resolvers, models, objects, tests, server creation, debugging, or any NestJS/nest-server development task. Handles lt server commands, security analysis, test creation, and all backend development. ALWAYS reads CrudService base class before working with Services.",
+  "forks": 2,
+  "git_clone_https": "https://github.com/lenneTech/cli.git",
+  "git_clone_ssh": "git@github.com:lenneTech/cli.git",
+  "githubUrl": "https://github.com/lenneTech/cli/tree/main/src/templates/claude-skills/nest-server-generator",
+  "hasMarketplace": false,
+  "id": "lennetech-cli-src-templates-claude-skills-nest-server-generator-skill-md",
+  "name": "nest-server-generator",
+  "path": "SKILL.md",
+  "repository": "lenneTech/cli",
+  "skills_zip_url": "https://github.com/lenneTech/cli/archive/refs/heads/main.zip",
+  "stars": 10,
+  "tarball_api_url": "https://api.github.com/repos/lenneTech/cli/tarball",
+  "tarball_url": "https://github.com/lenneTech/cli/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1762906969,
+  "updatedAtIso": "2025-11-12T00:22:49+00:00",
+  "zipball_api_url": "https://api.github.com/repos/lenneTech/cli/zipball"
+}

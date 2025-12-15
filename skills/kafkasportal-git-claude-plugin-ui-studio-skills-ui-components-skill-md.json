@@ -1,0 +1,23 @@
+{
+  "author": "Kafkasportal",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/246113828?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "This skill should be used when the user asks to \"create a component\", \"build a UI component\", \"generate a React component\", \"make a new component\", \"add a component\", or mentions component types like \"card\", \"button\", \"form\", \"input\", \"widget\", \"kpi card\", \"stat card\", \"dashboard widget\". Provides comprehensive guidance for creating production-ready React components with TypeScript, Tailwind CSS, and modern best practices.",
+  "forks": 0,
+  "git_clone_https": "https://github.com/Kafkasportal/git.git",
+  "git_clone_ssh": "git@github.com:Kafkasportal/git.git",
+  "githubUrl": "https://github.com/Kafkasportal/git/tree/main/.claude-plugin/ui-studio/skills/ui-components",
+  "hasMarketplace": false,
+  "id": "kafkasportal-git-claude-plugin-ui-studio-skills-ui-components-skill-md",
+  "name": "ui-components",
+  "path": "SKILL.md",
+  "repository": "Kafkasportal/git",
+  "skills_zip_url": "https://github.com/Kafkasportal/git/archive/refs/heads/main.zip",
+  "stars": 2,
+  "tarball_api_url": "https://api.github.com/repos/Kafkasportal/git/tarball",
+  "tarball_url": "https://github.com/Kafkasportal/git/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1765054021,
+  "updatedAtIso": "2025-12-06T20:47:01+00:00",
+  "zipball_api_url": "https://api.github.com/repos/Kafkasportal/git/zipball"
+}

@@ -1,0 +1,23 @@
+{
+  "author": "pgflow-dev",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/189922136?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Edit and improve existing notes iteratively. Use when user says \"work on [note/topic]\", \"refine this [note/idea]\", \"add details to X\", \"explore options for X\", \"let's think through X\".",
+  "forks": 14,
+  "git_clone_https": "https://github.com/pgflow-dev/pgflow.git",
+  "git_clone_ssh": "git@github.com:pgflow-dev/pgflow.git",
+  "githubUrl": "https://github.com/pgflow-dev/pgflow/tree/main/.claude/skills/note-refine",
+  "hasMarketplace": false,
+  "id": "pgflow-dev-pgflow-claude-skills-note-refine-skill-md",
+  "name": "note-refine",
+  "path": "SKILL.md",
+  "repository": "pgflow-dev/pgflow",
+  "skills_zip_url": "https://github.com/pgflow-dev/pgflow/archive/refs/heads/main.zip",
+  "stars": 187,
+  "tarball_api_url": "https://api.github.com/repos/pgflow-dev/pgflow/tarball",
+  "tarball_url": "https://github.com/pgflow-dev/pgflow/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1763277023,
+  "updatedAtIso": "2025-11-16T07:10:23+00:00",
+  "zipball_api_url": "https://api.github.com/repos/pgflow-dev/pgflow/zipball"
+}

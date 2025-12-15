@@ -1,0 +1,23 @@
+{
+  "author": "lenneTech",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/51728218?v=4",
+  "branch": "main",
+  "crawledFrom": "https://skillsmp.com",
+  "description": "Expert for Test-Driven Development (TDD) with NestJS and @lenne.tech/nest-server. Creates story tests in test/stories/, analyzes requirements, writes comprehensive tests, then uses nest-server-generator skill to implement features until all tests pass. Ensures high code quality and security compliance. Use in projects with @lenne.tech/nest-server in package.json dependencies (supports monorepos with projects/*, packages/*, apps/* structure).",
+  "forks": 2,
+  "git_clone_https": "https://github.com/lenneTech/cli.git",
+  "git_clone_ssh": "git@github.com:lenneTech/cli.git",
+  "githubUrl": "https://github.com/lenneTech/cli/tree/main/src/templates/claude-skills/story-tdd",
+  "hasMarketplace": false,
+  "id": "lennetech-cli-src-templates-claude-skills-story-tdd-skill-md",
+  "name": "story-tdd",
+  "path": "SKILL.md",
+  "repository": "lenneTech/cli",
+  "skills_zip_url": "https://github.com/lenneTech/cli/archive/refs/heads/main.zip",
+  "stars": 10,
+  "tarball_api_url": "https://api.github.com/repos/lenneTech/cli/tarball",
+  "tarball_url": "https://github.com/lenneTech/cli/archive/refs/heads/main.tar.gz",
+  "updatedAt": 1762906969,
+  "updatedAtIso": "2025-11-12T00:22:49+00:00",
+  "zipball_api_url": "https://api.github.com/repos/lenneTech/cli/zipball"
+}
